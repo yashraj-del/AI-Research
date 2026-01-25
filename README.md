@@ -1,4 +1,4 @@
-# ResearchX ✨  
+# ResearchAI ✨  
 AI-Powered Research Document Generator 🔥  
 
 ## 🧠 About  
