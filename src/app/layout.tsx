@@ -5,6 +5,7 @@ import { ThemeProvider } from "next-themes";
 import ToasterwithTheme from "@/components/ui/ToasterwithTheme";
 import { unstable_ViewTransition as ViewTransition } from "react";
 import Navbar from "@/components/Navbar";
+import LenisScroll from "@/components/LenisScroll";
 
 const font = Lora({ subsets: ["latin"] });
 
@@ -23,6 +24,7 @@ export default function RootLayout({
       <body className={font.className}>
         <ThemeProvider attribute="class">
           <Navbar />
+          <LenisScroll />
           <ViewTransition>{children}</ViewTransition>
           <ToasterwithTheme />
         </ThemeProvider>
