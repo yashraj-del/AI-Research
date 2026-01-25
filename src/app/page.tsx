@@ -109,6 +109,13 @@ const Page = () => {
     <div className="min-h-screen flex flex-col w-full dark:bg-neutral-900">
       {/* Hero Section */}
       <section className="relative w-full py-24 min-h-dvh flex flex-col items-center justify-center overflow-hidden">
+        {/* Grid Background Pattern */}
+        {/* Box Grid Background */}
+        <div className="absolute inset-0 z-0 pointer-events-none bg-[size:50px_50px] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_0%,#000_70%,transparent_100%)]"
+          style={{
+            backgroundImage: 'linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px), linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px)'
+          }}
+        />
         <div className="absolute -top-40 left-1/2 -translate-x-1/2 lg:w-2/3 h-72 bg-primary/20 rounded-full blur-[300px]" />
         <div className="container px-4 md:px-6 flex flex-col items-center text-center gap-6 pt-8 md:pt-12">
           <m.div
@@ -189,14 +196,14 @@ const Page = () => {
                           <div
                             key={`mocktext-${i}`}
                             className={`h-4 ${i === 0
-                                ? "h-6 w-3/4"
-                                : i === 4
-                                  ? "w-full"
-                                  : i === 5
-                                    ? "w-4/5"
-                                    : i === 3
-                                      ? "w-5/6"
-                                      : "w-full"
+                              ? "h-6 w-3/4"
+                              : i === 4
+                                ? "w-full"
+                                : i === 5
+                                  ? "w-4/5"
+                                  : i === 3
+                                    ? "w-5/6"
+                                    : "w-full"
                               } bg-primary/10 rounded-md`}
                           ></div>
                         ))}
@@ -238,8 +245,14 @@ const Page = () => {
       </section>
 
       {/* Features Section */}
-      <section className="w-full py-32 bg-muted/30">
-        <div className="container px-4 md:px-6 max-w-7xl mx-auto">
+      <section className="w-full py-32 bg-muted/30 relative overflow-hidden">
+        {/* Box Grid Background for Features */}
+        <div className="absolute inset-0 z-0 opacity-30 pointer-events-none bg-[size:40px_40px]"
+          style={{
+            backgroundImage: 'linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px), linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px)'
+          }}
+        />
+        <div className="container px-4 md:px-6 max-w-7xl mx-auto relative z-10">
           <div className="text-center mb-12">
             <h2
               className={cn(
@@ -407,7 +420,7 @@ const Page = () => {
           </a>
         </p>
       </section>
-    </div>
+    </div >
   );
 };
 
