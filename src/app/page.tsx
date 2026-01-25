@@ -125,9 +125,11 @@ const Page = () => {
             >
               AI Document
               <span className="px-2 md:px-4 relative">
-                <img
+                <Image
                   src={"/assets/line.svg"}
                   alt="."
+                  width={200}
+                  height={20}
                   className="absolute -bottom-1 left-3 z-10 w-11/12 -rotate-5"
                 />
                 <p className="inline relative z-20">Research</p>
@@ -186,17 +188,16 @@ const Page = () => {
                         .map((_, i) => (
                           <div
                             key={`mocktext-${i}`}
-                            className={`h-4 ${
-                              i === 0
+                            className={`h-4 ${i === 0
                                 ? "h-6 w-3/4"
                                 : i === 4
-                                ? "w-full"
-                                : i === 5
-                                ? "w-4/5"
-                                : i === 3
-                                ? "w-5/6"
-                                : "w-full"
-                            } bg-primary/10 rounded-md`}
+                                  ? "w-full"
+                                  : i === 5
+                                    ? "w-4/5"
+                                    : i === 3
+                                      ? "w-5/6"
+                                      : "w-full"
+                              } bg-primary/10 rounded-md`}
                           ></div>
                         ))}
                     </div>
@@ -220,14 +221,18 @@ const Page = () => {
             height={100}
           />
         </div>
-        <img
+        <Image
           src="/assets/dots.svg"
           alt="."
+          width={200}
+          height={200}
           className="absolute top-40 -left-20 opacity-60 hidden md:block"
         />
-        <img
+        <Image
           src="/assets/dots.svg"
           alt="."
+          width={200}
+          height={200}
           className="absolute bottom-80 -right-20 opacity-60 hidden md:block"
         />
       </section>
