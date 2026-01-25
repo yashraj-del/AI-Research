@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Lora } from "next/font/google";
+import { Inter } from "next/font/google";
 import "./globals.css";
 import { ThemeProvider } from "next-themes";
 import ToasterwithTheme from "@/components/ui/ToasterwithTheme";
@@ -7,7 +7,7 @@ import { unstable_ViewTransition as ViewTransition } from "react";
 import Navbar from "@/components/Navbar";
 import LenisScroll from "@/components/LenisScroll";
 
-const font = Lora({ subsets: ["latin"] });
+const font = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
   title: "AI Document Research",
