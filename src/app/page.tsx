@@ -346,7 +346,7 @@ const Page = () => {
                 "text-3xl md:text-6xl font-bold mb-4"
               )}
             >
-              Why Choose ResearchX
+              Why Choose ResearchAI
             </h2>
             <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
               Our platform offers numerous advantages for researchers, students,

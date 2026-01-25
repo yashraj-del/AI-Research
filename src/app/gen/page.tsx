@@ -112,24 +112,22 @@ const Index = () => {
                   className="flex flex-col items-center z-10 w-1/2 md:w-auto"
                 >
                   <div
-                    className={`w-12 h-12 rounded-full flex items-center justify-center ${
-                      index + 1 === step
+                    className={`w-12 h-12 rounded-full flex items-center justify-center ${index + 1 === step
                         ? "bg-primary text-primary-foreground"
                         : index + 1 < step
-                        ? "bg-secondary text-secondary-foreground"
-                        : "bg-muted text-muted-foreground"
-                    }`}
+                          ? "bg-secondary text-secondary-foreground"
+                          : "bg-muted text-muted-foreground"
+                      }`}
                   >
                     {item.icon}
                   </div>
                   <span
-                    className={`mt-2 text-sm font-medium ${
-                      index + 1 === step
+                    className={`mt-2 text-sm font-medium ${index + 1 === step
                         ? "text-primary"
                         : index + 1 < step
-                        ? "text-primary/80"
-                        : "text-muted-foreground"
-                    }`}
+                          ? "text-primary/80"
+                          : "text-muted-foreground"
+                      }`}
                   >
                     {item.label}
                   </span>
@@ -246,7 +244,7 @@ const Index = () => {
       </main>
 
       <footer className="py-4 px-6 border-t text-center text-sm text-muted-foreground mt-10">
-        <p>ResearchX AI • Professional Document Generator</p>
+        <p>ResearchAI • Professional Document Generator</p>
       </footer>
     </div>
   );

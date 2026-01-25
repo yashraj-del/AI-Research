@@ -11,12 +11,12 @@ const Navbar = () => {
         className="flex items-center justify-center gap-2 tracking-tight text-lg md:text-xl font-medium"
       >
         <div className="size-8 rounded-full bg-gradient-to-br from-primary via-purple-500 to-indigo-600 shadow-inner shadow-white/20"></div>
-        ResearchX
+        ResearchAI
       </Link>
       <div className="flex items-center justify-center gap-2 px-2">
         <ThemeToggle />
         <a
-          href="https://github.com/adityadomle/ResearchX"
+          href="https://github.com/adityadomle/ResearchAI"
           target="_blank"
           rel="noopener noreferrer"
         >
