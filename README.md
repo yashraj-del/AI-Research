@@ -17,5 +17,3 @@ ResearchX allows you to **generate comprehensive research documents** using adva
 - AI Integration: Gemini API (or equivalent) for high-quality content  
 - Document Processing: Export support for DOCX and PDF formats  
 
-## 📄 License  
-MIT © 2026 Aditya Domle ✨
