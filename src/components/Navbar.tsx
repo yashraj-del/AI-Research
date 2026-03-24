@@ -20,7 +20,7 @@ const Navbar = () => {
           target="_blank"
           rel="noopener noreferrer"
         >
-          <Button className="rounded-full">Github</Button>
+          
         </a>
       </div>
     </nav>
